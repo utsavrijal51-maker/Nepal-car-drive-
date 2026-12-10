@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070F"/>
+      <stop offset="55%" stop-color="#0A1226"/>
+      <stop offset="100%" stop-color="#141E38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#FFB700"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="315" r="210" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="3" stroke-dasharray="12 8"/>
+  <circle cx="960" cy="315" r="145" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="960" cy="315" r="75" stroke="#FFB700" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M960 215L1010 365L960 335L910 365L960 215Z" fill="#00E5FF"/>
+  <rect x="80" y="110" width="280" height="40" rx="20" fill="#00E5FF" fill-opacity="0.12" stroke="#00E5FF" stroke-opacity="0.4"/>
+  <text x="105" y="136" fill="#00E5FF" font-family="monospace" font-size="18" font-weight="bold">500M² 3D OPEN WORLD • 4K</text>
+  <text x="80" y="245" fill="#FFFFFF" font-family="sans-serif" font-size="74" font-weight="900" letter-spacing="2">APEX HORIZON 4K</text>
+  <rect x="80" y="275" width="560" height="6" rx="3" fill="url(#accent)"/>
+  <text x="80" y="340" fill="#94A3B8" font-family="sans-serif" font-size="28" font-weight="500">Open-World 3D Supercar Simulation • Radar HUD • Day/Night Cycle</text>
+  <text x="80" y="420" fill="#00E5FF" font-family="monospace" font-size="22" font-weight="bold">MAKE BY UTSAVRIJAL • HIGH-NOON SUNSHINE &amp; NEON MIDNIGHT</text>
+  <text x="80" y="530" fill="#E2E8F0" font-family="monospace" font-size="18">5 DISTRICTS • 360° DRIFT PHYSICS • DYNO TUNING • WEBGL 4K</text>
+</svg>

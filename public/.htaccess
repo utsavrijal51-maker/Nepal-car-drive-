@@ -1,0 +1,77 @@
+# ==============================================================================
+# High-Performance SEO, Caching & SPA Routing Configuration for wining.free.je
+# ==============================================================================
+
+# Enable RewriteEngine for Single-Page Application (SPA) & Deep SEO Crawlers
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Serve existing files and directories directly (robots.txt, sitemap.xml, manifest.json, assets)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Fallback all other routes to index.html with HTTP 200 OK
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# GZIP / Deflate Compression for High Lighthouse & Core Web Vitals Performance
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript
+  AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/rss+xml
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml application/vnd.ms-fontobject application/x-font-ttf font/opentype
+</IfModule>
+
+# Browser Caching Headers (Expires & Cache-Control)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 month"
+
+  # HTML: Always revalidate so app updates deploy instantly
+  ExpiresByType text/html "access plus 0 seconds"
+
+  # Static Assets (Images, Icons, Fonts)
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+
+  # CSS & JS Bundle Assets
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+
+  # Data & Manifests
+  ExpiresByType application/manifest+json "access plus 1 week"
+  ExpiresByType application/xml "access plus 1 day"
+  ExpiresByType text/plain "access plus 1 day"
+</IfModule>
+
+# Security & SEO Trust Headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+  # Ensure index.html is revalidated for fresh SEO content
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+
+  # Cache immutable assets in /assets/
+  <FilesMatch "\.(js|css|svg|png|webp|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+# Correct MIME types for SEO & WebGL assets
+<IfModule mod_mime.c>
+  AddType application/manifest+json .webmanifest .json
+  AddType application/xml .xml
+  AddType image/svg+xml .svg
+  AddType text/plain .txt
+  AddType font/woff2 .woff2
+</IfModule>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Modern Web Studio",
+  "description": "An interactive digital engineering studio portfolio with selected works, services, project estimator, and an embedded 4K Ultra 3D open-world car game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

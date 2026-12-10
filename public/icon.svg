@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="256" y1="92" x2="256" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" stroke="#f5c542" stroke-opacity="0.28" stroke-width="6"/>
+  <path d="M96 364L198 188L256 276L318 164L416 364H96Z" fill="#1e293b" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="4"/>
+  <path d="M198 188L226 232L204 222L184 242L168 238L198 188Z" fill="#f8fafc"/>
+  <path d="M318 164L348 224L324 212L306 232L286 220L318 164Z" fill="#f8fafc"/>
+  <path d="M256 108L364 384L256 324L148 384L256 108Z" fill="url(#crimson)" stroke="#fda4af" stroke-width="4"/>
+  <path d="M256 168L318 338L256 298L194 338L256 168Z" fill="#0b1224"/>
+  <circle cx="256" cy="248" r="22" fill="#f5c542"/>
+</svg>
